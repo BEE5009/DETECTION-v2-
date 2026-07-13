@@ -31,6 +31,9 @@ Thumbs.db
 # Ignore data folders
 data/
 
+# Ignore large media folder
+save img vi/
+
 # Ignore local model or large files if present
 *.h5
 *.pth

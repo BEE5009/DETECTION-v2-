@@ -1,0 +1,6 @@
+data/
+*.h5
+*.pth
+*.ckpt
+model.p
+

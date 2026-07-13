@@ -1,0 +1,1 @@
+# Sign Language Detector`n`nThis repository contains a Python sign-language detector project with data collection, dataset creation, training, and inference scripts. The data folder is intentionally excluded from the repository.
